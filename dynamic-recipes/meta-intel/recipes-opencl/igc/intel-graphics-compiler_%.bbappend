@@ -1,3 +1,6 @@
+# layervars.conf is not applied to bbappends, pull in the LLVM versions explicitly
+require ${LAYERDIR_meta-clang-revival}/conf/include/llvm-versions.inc
+
 DEPENDS:remove = "clang clang-cross-x86_64 opencl-clang"
 DEPENDS:append = " clang17 clang17-cross-x86_64 opencl-clang17"
 
