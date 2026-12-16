@@ -7,7 +7,7 @@ SRC_URI = "git://github.com/KhronosGroup/SPIRV-LLVM-Translator;protocol=https;br
            "
 
 PV = "17.0.20"
-SRCREV = "9cfd7296dc81df56ec76a71d37a201c5a45860b4"
+SRCREV = "cbe055dc4bd43d75e0d5a8d1c23475ae5deee306"
 
 DEPENDS = "spirv-headers spirv-tools spirv-tools-native clang17"
 
